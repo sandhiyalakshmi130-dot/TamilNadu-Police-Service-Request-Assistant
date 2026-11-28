@@ -1,12 +1,5 @@
 # Tamil Nadu Police Service Request & Knowledge Assistant
 
-**Intern Name:** SANDHIYA  
-**Project Coordinator:** PRAVEEN A  
-**Organization:** Career Solutions, Chennai  
-**Deliverable:** Working Real-Time Pilot Application & Technical Project Report  
-
----
-
 ## Project Overview
 
 An internal web application pilot for Tamil Nadu Police station staff and coordinators to record non-emergency administrative public service requests (`document_request`, `permission_request`, `general_enquiry`) in **English (`en`)** and **Tamil (`ta`)**, draft PII-redacted summaries, identify missing information, retrieve grounded answers with citations from coordinator-approved SOP documents, pause at a **LangGraph human-in-the-loop approval checkpoint**, and monitor live station queues with 3-second polling.
